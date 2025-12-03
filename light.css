@@ -1,0 +1,149 @@
+
+.menu{
+    background : #ffffff; /*Toute l'arrière*/
+    display: flex; /*Mettre sur la meme ligne pour le flex*/
+    padding: 10px;
+   align-items: center;
+   justify-content: space-between; /* Ajouté pour séparer le logo du menu */
+}
+.menu img{
+    height: 100px;
+}
+
+.menu ul{
+    list-style: none;/*Enlever */
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+
+    
+}
+
+.menu ul li{
+    position: relative;
+}
+ .menu a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 30px;
+    display: block;
+    transition: color 0.3s;
+}
+.menu a:hover {
+    color: #007bff; /* Couleur d'accentuation */
+}
+.accueil {
+    position: relative; 
+    width: 100%;
+    min-height: 500px; 
+}
+.accueil img {
+    width: 100%; 
+    height: auto; 
+    display: block; /* S'assure qu'elle n'est pas traitée comme du texte */
+}
+
+.Solution{
+   position: absolute; 
+    text-align: center;
+    top: 50%;
+    color: #ffffff;
+    background-color: rgba(0, 50, 100, 0.6);
+    width: 40%; 
+    left: 30%; 
+    padding: 20px 0; 
+    margin-top: -70px;
+}
+
+.Solution h1{
+    font-size: 25px;
+    margin-bottom: 30px;
+    color: #ff9900;
+    font-size: bold;
+}
+.Solution h2{
+    font-size: 25px;
+    margin-bottom: 30px;
+    color: #ff9900;
+    font-weight: bold;
+}
+.Solution p{
+    font-size: 25px;
+    margin-bottom: 30px;
+    color: #ffffff;
+    font-weight: bold;
+
+}
+footer{
+background: black;
+}
+.footer {
+    display: flex; /* Utilise Flexbox pour aligner les colonnes */
+    justify-content: space-around; /* Espace les trois blocs */
+    /* align-items: flex-start;/*aligner tous les éléments au début de l'axe secondaire, c'est-à-dire en haut.* */
+    padding: 40px 5%;
+    background-color: #333; /* Fond gris foncé */
+    color: #f4f4f4; 
+    
+}
+
+.footer h3 {
+    color: #ff9900; 
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer p {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.button-contact {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #ff9900;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px; /*espace extérieur*/
+    font-weight: bold;
+}
+
+/* CSS spécifique pour les écrans <= 912px surface Pro 7*/
+@media (max-width: 912px) {
+    .menu {
+        padding: 15px;
+    }
+    .menu img {
+        height: 80px; /* Réduction de la taille du logo */
+    }
+
+    .menu ul {
+        gap: 25px;
+        font-size: 18px; /* Réduction de la taille de la police */
+    }
+    
+    .footer {
+        flex-wrap: wrap; /* Permet aux colonnes de passer à la ligne si l'espace manque */
+        padding: 30px 4%; 
+        justify-content: space-between;
+        margin-top:-85px;
+    }
+
+    .footer-contact, 
+    .footer-horaires, 
+    .footer-message {
+        width: 48%; 
+        margin-bottom: 25px;
+    }
+    
+    .Solution {
+        width: 65%; /* Augmenter la largeur du bloc de texte */
+        left: 17%; /* Centrer le bloc */
+        padding: 15px 0;
+    }
+    .Solution h1, .Solution h2, .Solution p {
+        font-size: 20px; 
+    }
+    
+}

@@ -1,0 +1,105 @@
+.menu{
+    background : #ffffff; /*Toute l'arrière*/
+    display: flex; /*Mettre sur la meme ligne pour le flex*/
+    padding: 10px;
+   align-items: center;
+   justify-content: space-between; /* Ajouté pour séparer le logo du menu */
+}
+.menu img{
+    height: 100px;
+    margin-right: 20px;
+}
+
+.menu ul{
+    list-style: none;/*Enlever */
+    display: flex;
+    gap: 20px;
+    font-size: 20px;
+}
+
+.menu ul li{
+    position: relative;
+}
+ .menu a {
+    text-decoration: none;
+    color: #333;
+    padding: 5px 30px;
+    display: block;
+    transition: color 0.3s;
+}
+.menu a:hover {
+    color: #007bff; /* Couleur d'accentuation */
+}
+.saisir {
+    margin-bottom: 20px; /* Ajoute de l'espace au bas de chaque champ (Nom, Email, etc.) */
+}
+
+.formulaire label {
+    display: block; /* Chaque étiquette prend sa propre ligne */
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+.formulaire input[type="text"],
+.formulaire input[type="email"],
+.formulaire input[type="tel"],
+.formulaire textarea{
+    width: 100%;
+    padding: 10px;
+     border-radius: 4px;
+}
+.button-envoyer {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #007bff; /* Couleur bleue */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 18px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.button-submit:hover {
+    background-color: #0056b3;
+
+}
+footer{
+background: black;
+}
+.footer {
+    display: flex; /* Utilise Flexbox pour aligner les colonnes */
+    justify-content: space-around; /* Espace les trois blocs */
+    /* align-items: flex-start;/*aligner tous les éléments au début de l'axe secondaire, c'est-à-dire en haut.* */
+    padding: 40px 5%;
+    background-color: #333; /* Fond gris foncé */
+    color: #f4f4f4; 
+    
+}
+
+.footer h3 {
+    color: #ff9900; 
+    margin-bottom: 15px;
+    font-size: 20px;
+}
+
+.footer p {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.button-contact {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #ff9900;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px; /*espace extérieur*/
+    font-weight: bold;
+}
+
+ .contact {
+        max-width: 80%; /* Le formulaire peut prendre plus de place sur tablette */
+    }
